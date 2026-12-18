@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="365" height="136" viewBox="0 0 365 136">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff5f6d"><animate attributeName="stop-color" values="#ff5f6d;#ffc371;#f9f871;#6be585;#4cc9f0;#b388ff;#ff5f6d" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="25%" stop-color="#ffc371"><animate attributeName="stop-color" values="#ffc371;#f9f871;#6be585;#4cc9f0;#b388ff;#ff5f6d;#ffc371" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="50%" stop-color="#f9f871"><animate attributeName="stop-color" values="#f9f871;#6be585;#4cc9f0;#b388ff;#ff5f6d;#ffc371;#f9f871" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="75%" stop-color="#6be585"><animate attributeName="stop-color" values="#6be585;#4cc9f0;#b388ff;#ff5f6d;#ffc371;#f9f871;#6be585" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#4cc9f0"><animate attributeName="stop-color" values="#4cc9f0;#b388ff;#ff5f6d;#ffc371;#f9f871;#6be585;#4cc9f0" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+  </defs>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="url(#rainbow)" xml:space="preserve">
+  <text x="10" y="20">██████╗  █████╗ ██╗   ██╗██╗██████╗</text>
+  <text x="10" y="40">██╔══██╗██╔══██╗██║   ██║██║██╔══██╗</text>
+  <text x="10" y="60">██║  ██║███████║██║   ██║██║██║  ██║</text>
+  <text x="10" y="80">██║  ██║██╔══██║╚██╗ ██╔╝██║██║  ██║</text>
+  <text x="10" y="100">██████╔╝██║  ██║ ╚████╔╝ ██║██████╔╝</text>
+  <text x="10" y="120">╚═════╝ ╚═╝  ╚═╝  ╚═══╝  ╚═╝╚═════╝</text>
+  </g>
+</svg>
