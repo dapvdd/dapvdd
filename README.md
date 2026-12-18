@@ -1,62 +1,64 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&text=David%20Candra%20Wicaksono&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=networking%20%C2%B7%20systems%20%C2%B7%20cloud%20%C2%B7%20automation&descAlignY=58&descSize=16" alt="David Candra Wicaksono — networking, systems, cloud, automation" width="100%" />
+```text
+██████╗  █████╗ ██╗   ██╗██╗██████╗
+██╔══██╗██╔══██╗██║   ██║██║██╔══██╗
+██║  ██║███████║██║   ██║██║██║  ██║
+██║  ██║██╔══██║╚██╗ ██╔╝██║██║  ██║
+██████╔╝██║  ██║ ╚████╔╝ ██║██████╔╝
+╚═════╝ ╚═╝  ╚═╝  ╚═══╝  ╚═╝╚═════╝
+```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=whoami+%3E+internet+engineering+student+%40+UGM;currently+building+%3E+control+planes+for+small+fleets;provisioning+%C2%B7+monitoring+%C2%B7+automation" alt="whoami: internet engineering student at UGM" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=F778BA&center=true&vCenter=true&width=560&lines=whoami+%3E+internet+engineering+student+%40+UGM;networking+%C2%B7+systems+%C2%B7+cloud+%C2%B7+automation;still+building%2C+still+learning" alt="typing intro" />
 
 </div>
 
 ```console
-$ whoami
-david — Internet Engineering Technology student at Universitas Gadjah Mada
-
 $ cat ./focus.txt
-networking · systems · cloud infrastructure · automation
+> networking, systems, cloud, automation — and agentic AI tooling
+> homelab-first: if it runs at home, it can run anywhere
 
-$ ./philosophy --short
-I like building things that run themselves:
-provisioning, monitoring, and control planes for small fleets of machines.
+$ uptime
+> still building, still learning
 ```
 
-## 🛠️ Featured projects
+### Featured projects
 
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| **[NimbusOps](https://github.com/dapvdd/NimbusOPS)** | Self-hosted hybrid infrastructure control plane: SSH-based server provisioning, image deployment, and telemetry for VMs across a home lab and Azure | Python · TypeScript · Docker |
-| **[Zero-Touch Deployment](https://github.com/dapvdd/ztd-infrastructure)** | Raspberry Pi provisioning system — a device boots, finds the staging network, and configures itself. Built with a cross-program team at SV UGM | Python · Linux · Networking |
-| **[AGAIN](https://github.com/dapvdd/AGAIN)** | Personal life tracker with seven life pillars, a wallet, and an AI writing copilot that never auto-saves — live at [again-gilt.vercel.app](https://again-gilt.vercel.app) | Next.js · Supabase |
-| **[SPECTRA](https://github.com/dapvdd/SPECTRA)** | Evidence-driven PC hardware catalog with per-field provenance and fail-closed build-planner compatibility checks | FastAPI · React · SQLite |
-| **[nas-observability](https://github.com/dapvdd/nas-observability)** | Prometheus, Grafana, Node Exporter, and Blackbox Exporter stack for a home NAS | Prometheus · Grafana · Docker |
+| Project | What it is |
+| --- | --- |
+| [NimbusOps](https://github.com/dapvdd/NimbusOPS) | Self-hosted hybrid infrastructure control plane — monitoring and Docker orchestration across cloud and local servers |
+| [Zero-Touch Deployment](https://github.com/dapvdd/ztd-infrastructure) | Raspberry Pi zero-touch provisioning for IoT units |
+| [AGAIN](https://github.com/dapvdd/AGAIN) | Personal life tracker across seven pillars, with an AI copilot |
+| [SPECTRA](https://github.com/dapvdd/SPECTRA) | Research tooling and specs |
+| [nas-observability](https://github.com/dapvdd/nas-observability) | Observability for a home NAS |
 
-## 🧰 Toolbox
+### Toolbox
 
-<div align="center">
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=f778ba)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=f778ba)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=f778ba)
+![Microsoft Azure](https://img.shields.io/badge/Azure-0d1117?style=for-the-badge&logo=microsoftazure&logoColor=f778ba)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=f778ba)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=f778ba)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=f778ba)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-0d1117?style=for-the-badge&logo=raspberrypi&logoColor=f778ba)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-000000?style=flat-square&logo=tailscale&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+### Contribution snake
 
-</div>
-
-## 🌐 Elsewhere
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dapvdd/dapvdd/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dapvdd/dapvdd/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dapvdd/dapvdd/output/github-contribution-grid-snake.svg" />
+</picture>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-davidcandrawicaksono-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davidcandrawicaksono/)
-[![Credly](https://img.shields.io/badge/Credly-11%20Cisco%20badges-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/david-candra-wicaksono/badges/credly)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=f778ba)](https://www.linkedin.com/in/davidcandrawicaksono/)
+[![Credly](https://img.shields.io/badge/Credly-0d1117?style=for-the-badge&logo=credly&logoColor=f778ba)](https://www.credly.com/users/david-candra-wicaksono/badges/credly)
 
-</div>
+```console
+$ exit
+> see you in the logs
+```
 
-<div align="center">
-<sub><code>$ uptime</code> — still building, still learning.</sub>
 </div>
