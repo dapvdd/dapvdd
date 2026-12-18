@@ -1,13 +1,7 @@
 <div align="center">
 
-```text
-██████╗  █████╗ ██╗   ██╗██╗██████╗
-██╔══██╗██╔══██╗██║   ██║██║██╔══██╗
-██║  ██║███████║██║   ██║██║██║  ██║
-██║  ██║██╔══██║╚██╗ ██╔╝██║██║  ██║
-██████╔╝██║  ██║ ╚████╔╝ ██║██████╔╝
-╚═════╝ ╚═╝  ╚═╝  ╚═══╝  ╚═╝╚═════╝
-```
+<img src="assets/ascii-david.svg" alt="DAVID" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=F778BA&center=true&vCenter=true&width=560&lines=whoami+%3E+internet+engineering+student+%40+UGM;networking+%C2%B7+systems+%C2%B7+cloud+%C2%B7+automation;still+building%2C+still+learning" alt="typing intro" />
 
