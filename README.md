@@ -9,7 +9,7 @@
 
 ```console
 $ cat ./focus.txt
-> networking, systems, cloud, automation — and agentic AI tooling
+> networking, systems, cloud, automation — and agentic AI tooling, Rust CLI tools
 > homelab-first: if it runs at home, it can run anywhere
 
 $ uptime
