@@ -25,6 +25,7 @@ $ uptime
 | [AGAIN](https://github.com/dapvdd/AGAIN) | Personal life tracker across seven pillars, with an AI copilot |
 | [SPECTRA](https://github.com/dapvdd/SPECTRA) | Research tooling and specs |
 | [nas-observability](https://github.com/dapvdd/nas-observability) | Observability for a home NAS |
+| [MINI-POPI](https://github.com/dapvdd/MINI-POPI) | Virtual office with a 3D Three.js workspace and a Chrome extension companion |
 
 ### Toolbox
 
