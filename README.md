@@ -22,7 +22,7 @@ $ uptime
 | --- | --- |
 | [NimbusOps](https://github.com/dapvdd/NimbusOPS) | Self-hosted hybrid infrastructure control plane — monitoring and Docker orchestration across cloud and local servers |
 | [Zero-Touch Deployment](https://github.com/dapvdd/ztd-infrastructure) | Raspberry Pi zero-touch provisioning for IoT units |
-| [AGAIN](https://github.com/dapvdd/AGAIN) | Personal life tracker across seven pillars, with an AI copilot |
+| [AGAIN](https://github.com/dapvdd/AGAIN) | Personal life tracker across seven pillars, with a wallet and an AI writing copilot that never auto-saves — [live app](https://again-gilt.vercel.app) |
 | [SPECTRA](https://github.com/dapvdd/SPECTRA) | Research tooling and specs |
 | [nas-observability](https://github.com/dapvdd/nas-observability) | Observability for a home NAS |
 | [MINI-POPI](https://github.com/dapvdd/MINI-POPI) | Virtual office with a 3D Three.js workspace and a Chrome extension companion |
