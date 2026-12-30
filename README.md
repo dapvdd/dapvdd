@@ -56,6 +56,7 @@ $ uptime
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=f778ba)](https://davidcandra-portofolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=f778ba)](https://www.linkedin.com/in/davidcandrawicaksono/)
 [![Credly](https://img.shields.io/badge/Credly-0d1117?style=for-the-badge&logo=credly&logoColor=f778ba)](https://www.credly.com/users/david-candra-wicaksono/badges/credly)
 
