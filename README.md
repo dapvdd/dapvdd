@@ -26,6 +26,7 @@ $ uptime
 | [SPECTRA](https://github.com/dapvdd/SPECTRA) | Evidence-driven PC hardware platform — catalog with per-field provenance, fail-closed build-planner compatibility checks, comparison and suitability ratings (FastAPI + React) |
 | [nas-observability](https://github.com/dapvdd/nas-observability) | NAS monitoring stack — Prometheus, Grafana, Node Exporter, and Blackbox Exporter |
 | [MINI-POPI](https://github.com/dapvdd/MINI-POPI) | Virtual office with a 3D Three.js workspace and a Chrome extension companion |
+| [David-Lab](https://github.com/dapvdd/David-Lab) | Personal homelab — self-hosted services, monitoring, and automation on a single low-power server |
 
 ### Toolbox
 
