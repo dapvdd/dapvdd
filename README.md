@@ -24,7 +24,6 @@ $ uptime
 | [Zero-Touch Deployment](https://github.com/dapvdd/ztd-infrastructure) | Raspberry Pi zero-touch provisioning for IoT units |
 | [AGAIN](https://github.com/dapvdd/AGAIN) | Personal life tracker across seven pillars, with a wallet and an AI writing copilot that never auto-saves — [live app](https://again-gilt.vercel.app) |
 | [SPECTRA](https://github.com/dapvdd/SPECTRA) | Evidence-driven PC hardware platform — catalog with per-field provenance, fail-closed build-planner compatibility checks, comparison and suitability ratings (FastAPI + React) |
-| [nas-observability](https://github.com/dapvdd/nas-observability) | NAS monitoring stack — Prometheus, Grafana, Node Exporter, and Blackbox Exporter |
 | [MINI-POPI](https://github.com/dapvdd/MINI-POPI) | Virtual office with a 3D Three.js workspace and a Chrome extension companion |
 | [David-Lab](https://github.com/dapvdd/David-Lab) | Personal homelab — self-hosted services, monitoring, and automation on a single low-power server |
 
